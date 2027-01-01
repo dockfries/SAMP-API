@@ -55,7 +55,7 @@ target_sources(sampapi
     GUI.h
     InputHandler.h
     KeyStuff.h
-    RPC.h
+    SampRPC.h
     Scripting.h
     Settings.h
     SpecialAction.h

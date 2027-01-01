@@ -70,6 +70,7 @@ sampapi::v037r5::CNetGame* netGame = sampapi::v037r5::RefNetGame();
   - R2 `CGame::CreateObject`、`CObject::CObject` 和 `CRemotePlayer::Spawn`（移除不存在的栈参数）；
   - DL `CCustomModels::CCustomModels`（无设备参数）、`CDownloadWindow::Show`（接收计数参数）、`CDownloadWindow::AddEntry`（接收末尾的详情参数）、`CMenu::CMenu`（补回标题参数）以及 `CMenuPool::Create`（在 id 之后补回标题参数）。
 * 最终复核补充的类型修正：R2 `CPed::CPed` 的玩家编号参数改为 `unsigned char`（R2 构造函数按单字节读取）；R1 `CPed::GetBonePosition` 的骨骼索引参数改为 `unsigned int`；所有版本的 `CObjectEdit` 构造函数指针转换返回类型改为 `void`。
+* 修复宿主工程的 Windows SDK 兼容性：将 R1/R2 各版本目录下的 `RPC.h` 改名为 `SampRPC.h`，避免版本目录加入 include path 后遮蔽系统 `<rpc.h>`；并在 R2 `CNetGame.h` 中补上缺失的 `RefNetGame()` 声明。
 
 ## 覆盖范围与限制
 

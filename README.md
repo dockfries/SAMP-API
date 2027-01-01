@@ -112,6 +112,10 @@ prove runtime behavior.  See the coverage notes below for known gaps.
   `unsigned char` for the player number (the constructor reads one byte); R1
   `CPed::GetBonePosition` now takes `unsigned int`; and the `CObjectEdit`
   constructor pointer casts return `void`.
+* Fixed Windows SDK compatibility for embedders: renamed the R1/R2 per-version
+  `RPC.h` header to `SampRPC.h` so it no longer shadows `<rpc.h>` when a version
+  directory is added to the include path, and added the missing `RefNetGame()`
+  declaration to the R2 `CNetGame.h`.
 
 ## Coverage notes and limitations
 
