@@ -23,6 +23,7 @@ namespace Commands {
     SAMPAPI_EXPORT void DrawChatTimestamps(const char*);
     SAMPAPI_EXPORT void ToggleAudioStreamMessages(const char*);
     SAMPAPI_EXPORT void ToggleURLMessages(const char*);
+    SAMPAPI_EXPORT void ToggleHUDScaleFix(const char*);
     SAMPAPI_EXPORT void PrintMemory(const char*);
     SAMPAPI_EXPORT void SetFrameLimiter(const char*);
     SAMPAPI_EXPORT void ToggleHeadMoves(const char*);

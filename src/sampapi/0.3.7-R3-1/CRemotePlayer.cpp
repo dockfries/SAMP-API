@@ -155,8 +155,8 @@ void CRemotePlayer::Update(Synchronization::IncarData* pData, TICK timestamp) {
     ((void(__thiscall*)(CRemotePlayer*, Synchronization::IncarData*, TICK))GetAddress(0x16C90))(this, pData, timestamp);
 }
 
-void CRemotePlayer::Update(Synchronization::PassengerData* pData, TICK timestamp) {
-    ((void(__thiscall*)(CRemotePlayer*, Synchronization::PassengerData*, TICK))GetAddress(0x16D80))(this, pData, timestamp);
+void CRemotePlayer::Update(Synchronization::PassengerData* pData) {
+    ((void(__thiscall*)(CRemotePlayer*, Synchronization::PassengerData*))GetAddress(0x16D80))(this, pData);
 }
 
 void CRemotePlayer::Remove() {

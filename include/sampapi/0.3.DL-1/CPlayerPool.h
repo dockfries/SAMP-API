@@ -49,6 +49,7 @@ public:
     BOOL           Delete(ID nId, int nReason = SAMPAPI_UNUSED);
     BOOL           Create(ID nId, const char* szName, BOOL bIsNPC);
     CRemotePlayer* GetPlayer(ID nId);
+    CPlayerInfo*   GetAt(ID nId);
     const char*    GetLocalPlayerName();
     BOOL           IsDisconnected(ID nId);
     BOOL           IsConnected(ID nId);

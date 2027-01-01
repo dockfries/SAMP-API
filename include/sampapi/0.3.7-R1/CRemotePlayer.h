@@ -133,7 +133,7 @@ public:
     void     Process();
     void     Update(Synchronization::OnfootData* pData, TICK timestamp);
     void     Update(Synchronization::IncarData* pData, TICK timestamp);
-    void     Update(Synchronization::PassengerData* pData, TICK timestamp = SAMPAPI_UNUSED);
+    void     Update(Synchronization::PassengerData* pData);
     void     Remove();
     void     Kill();
     void     Chat(const char* szText);

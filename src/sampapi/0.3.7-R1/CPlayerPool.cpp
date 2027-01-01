@@ -68,7 +68,7 @@ void CPlayerPool::RestoreCollision() {
 }
 
 const char* CPlayerPool::GetLocalPlayerName() {
-    return ((const char*(__thiscall*)(CPlayerPool*))GetAddress(0x13CD0))(this);
+    return ((const char*(__thiscall*)(CPlayerPool*))GetAddress(0xA000))(this);
 }
 
 CRemotePlayer* CPlayerPool::GetPlayer(ID nId) {
@@ -88,7 +88,7 @@ BOOL CPlayerPool::IsNPC(ID nId) {
 }
 
 void CPlayerPool::SetPing(ID nId, int nValue) {
-    ((void(__thiscall*)(CPlayerPool*, ID, int))GetAddress(0xB705))(this, nId, nValue);
+    ((void(__thiscall*)(CPlayerPool*, ID, int))GetAddress(0xB6F0))(this, nId, nValue);
 }
 
 void CPlayerPool::SetScore(ID nId, int nValue) {

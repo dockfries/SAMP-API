@@ -12,11 +12,11 @@
 SAMPAPI_BEGIN_V03DL_1
 
 CFont::CFont() {
-    ((void(__thiscall*)(CFont*))GetAddress(0x6B8D0))(this);
+    ((void(__thiscall*)(CFont*))GetAddress(0x6B310))(this);
 }
 
 CFont::CFont(ID3DXFont* pFont) {
-    *(void**)this = (void*)GetAddress(0xEA410);
+    *(void**)this = (void*)GetAddress(0x11C438);
     m_pFont = pFont;
 }
 

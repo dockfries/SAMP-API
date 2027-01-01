@@ -39,6 +39,7 @@ public:
     int               m_textSize[2];
     char              m_szCaption[65];
     BOOL              m_bServerside;
+    char              pad[536];
 
     CDialog(IDirect3DDevice9* pDevice);
 

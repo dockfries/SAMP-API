@@ -16,7 +16,7 @@ SAMPAPI_VAR CNetGame*& RefNetGame() {
 }
 
 SAMPAPI_VAR TICK& CNetGame::RefLastPlayersUpdateRequest() {
-    return *(TICK*)GetAddress(0x156B30);
+    return *(TICK*)GetAddress(0x156B38);
 }
 
 CNetGame::CNetGame(const char* szHostAddress, int nPort, const char* szNick, const char* szPass) {

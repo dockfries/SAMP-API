@@ -217,7 +217,7 @@ void CLocalPlayer::ProcessClassSelection() {
 }
 
 void CLocalPlayer::UpdateWeapons() {
-    ((void(__thiscall*)(CLocalPlayer*))GetAddress(0x5F40))(this);
+    ((void(__thiscall*)(CLocalPlayer*))GetAddress(0x60D0))(this);
 }
 
 void CLocalPlayer::ProcessSpectating() {

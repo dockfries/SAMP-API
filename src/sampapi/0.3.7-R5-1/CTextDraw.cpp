@@ -20,7 +20,7 @@ CTextDraw::~CTextDraw() {
 }
 
 void CTextDraw::SetText(const char* szText) {
-    ((void(__thiscall*)(CTextDraw*, const char*))GetAddress(0xB36E0))(this, szText);
+    ((void(__thiscall*)(CTextDraw*, const char*))GetAddress(0xB2F60))(this, szText);
 }
 
 void CTextDraw::Draw() {

@@ -19,8 +19,8 @@ SAMPAPI_VAR unsigned int& InputHandler::RefAntiCheatDetectCount() {
     return *(unsigned int*)GetAddress(0x21A130);
 }
 
-int InputHandler::WindowProc(unsigned int uMsg, unsigned int wParam, long lParam) {
-    return ((int(__stdcall*)(unsigned int, unsigned int, long))GetAddress(0x5DB40))(uMsg, wParam, lParam);
+int InputHandler::WindowProc(void* hWnd, unsigned int uMsg, unsigned int wParam, long lParam) {
+    return ((int(__stdcall*)(void*, unsigned int, unsigned int, long))GetAddress(0x5DB40))(hWnd, uMsg, wParam, lParam);
 }
 
 BOOL InputHandler::KeyPressHandler(unsigned int nKey) {

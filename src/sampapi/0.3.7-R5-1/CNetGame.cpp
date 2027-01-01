@@ -16,7 +16,7 @@ SAMPAPI_VAR CNetGame*& RefNetGame() {
 }
 
 SAMPAPI_VAR TICK& CNetGame::RefLastPlayersUpdateRequest() {
-    return *(TICK*)GetAddress(0x118A10);
+    return *(TICK*)GetAddress(0x118A18);
 }
 
 CNetGame::CNetGame(const char* szHostAddress, int nPort, const char* szNick, const char* szPass) {
@@ -124,11 +124,11 @@ void CNetGame::ResetMenuPool() {
 }
 
 void CNetGame::ResetLabelPool() {
-    ((void(__thiscall*)(CNetGame*))GetAddress(0x9490))(this);
+    ((void(__thiscall*)(CNetGame*))GetAddress(0x93F0))(this);
 }
 
 void CNetGame::ResetActorPool() {
-    ((void(__thiscall*)(CNetGame*))GetAddress(0x93F0))(this);
+    ((void(__thiscall*)(CNetGame*))GetAddress(0x9490))(this);
 }
 
 void CNetGame::Packet_UnoccupiedSync(Packet* pPacket) {
@@ -228,7 +228,7 @@ CVehiclePool* CNetGame::GetVehiclePool() {
 }
 
 RakClientInterface* CNetGame::GetRakClient() {
-    return ((RakClientInterface * (__thiscall*)(CNetGame*)) GetAddress(0xBBC0))(this);
+    return ((RakClientInterface * (__thiscall*)(CNetGame*)) GetAddress(0x1A50))(this);
 }
 
 __int64 CNetGame::GetCounter() {

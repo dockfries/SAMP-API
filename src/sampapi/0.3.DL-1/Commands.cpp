@@ -56,6 +56,11 @@ void Commands::ToggleURLMessages(const char* params) {
     (params);
 }
 
+void Commands::ToggleHUDScaleFix(const char* params) {
+    CMDPROC(GetAddress(0x682E0))
+    (params);
+}
+
 void Commands::PrintMemory(const char* params) {
     CMDPROC(GetAddress(0x682F0))
     (params);

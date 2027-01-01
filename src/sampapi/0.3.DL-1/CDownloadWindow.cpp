@@ -31,24 +31,16 @@ void CDownloadWindow::DoesExist(int nFileId) {
     ((void(__thiscall*)(CDownloadWindow*, int))GetAddress(0x6A610))(this, nFileId);
 }
 
-void CDownloadWindow::AddEntry(char nFileType, int nFileId, char nFileState, int nFileDownloaded, int nFileRemainDownload, int a7) {
-    ((void(__thiscall*)(CDownloadWindow*, char, int, char, int, int, int))GetAddress(0x6A720))(this, nFileType, nFileId, nFileState, nFileDownloaded, nFileRemainDownload, a7);
+void CDownloadWindow::AddEntry(char nFileType, int nFileId, char nFileState, int nFileDownloaded, int nFileRemainDownload, int nError, const char* szDetail) {
+    ((void(__thiscall*)(CDownloadWindow*, char, int, char, int, int, int, const char*))GetAddress(0x6A720))(this, nFileType, nFileId, nFileState, nFileDownloaded, nFileRemainDownload, nError, szDetail);
 }
 
-void CDownloadWindow::Show() {
-    ((void(__thiscall*)(CDownloadWindow*))GetAddress(0x6A2B0))(this);
-}
-
-void CDownloadWindow::ResetDialogControl(CDXUTDialog* pDialog) {
-    ((void(__thiscall*)(CDownloadWindow*, CDXUTDialog*))GetAddress(0x6A6E0))(this, pDialog);
+void CDownloadWindow::Show(int nCount) {
+    ((void(__thiscall*)(CDownloadWindow*, int))GetAddress(0x6A2B0))(this, nCount);
 }
 
 void CDownloadWindow::Draw() {
     ((void(__thiscall*)(CDownloadWindow*))GetAddress(0x6A350))(this);
-}
-
-void CDownloadWindow::FreePool() {
-    ((void(__thiscall*)(CDownloadWindow*))GetAddress(0x6A6E0))(this);
 }
 
 void CDownloadWindow::PushBack(DownloadedFileInfo* pInfo) {

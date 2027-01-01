@@ -31,7 +31,7 @@ void CPed::SetInitialState() {
 }
 
 AimStuff::Aim* CPed::GetAim() {
-    return ((AimStuff::Aim * (__thiscall*)(CPed*)) GetAddress(0xAB810))(this);
+    return ((AimStuff::Aim * (__thiscall*)(CPed*)) GetAddress(0xAB840))(this);
 }
 
 void CPed::SetAim(const AimStuff::Aim* pAim) {
@@ -191,15 +191,15 @@ void CPed::HoldObject(int nModel) {
 }
 
 BOOL CPed::EnablePassengerDrivebyMode() {
-    return ((BOOL(__thiscall*)(CPed*))GetAddress(0xACF90))(this);
+    return ((BOOL(__thiscall*)(CPed*))GetAddress(0xACBB0))(this);
 }
 
 void CPed::Extinguish() {
-    ((void(__thiscall*)(CPed*))GetAddress(0xAD0F0))(this);
+    ((void(__thiscall*)(CPed*))GetAddress(0xACD10))(this);
 }
 
 unsigned short CPed::GetCurrentWeaponAmmo() {
-    return ((unsigned short(__thiscall*)(CPed*))GetAddress(0xAD150))(this);
+    return ((unsigned short(__thiscall*)(CPed*))GetAddress(0xACD70))(this);
 }
 
 void CPed::EnableJetpack() {

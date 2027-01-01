@@ -20,7 +20,7 @@ void CAudio::StartRadio(int nStation) {
 }
 
 void CAudio::StopRadio() {
-    ((void(__thiscall*)(CAudio*))GetAddress(0xA2260))(this);
+    ((void(__thiscall*)(CAudio*))GetAddress(0xA2080))(this);
 }
 
 float CAudio::GetRadioVolume() {

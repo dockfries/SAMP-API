@@ -20,7 +20,7 @@ CConfig::CConfig(const char* szFile) {
 }
 
 CConfig::~CConfig() {
-    ((void(__thiscall*)(CConfig*))GetAddress(0x62056))(this);
+    ((void(__thiscall*)(CConfig*))GetAddress(0x62040))(this);
 }
 
 void CConfig::FindFirstFree() {

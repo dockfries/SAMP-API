@@ -60,7 +60,7 @@ public:
     CVector                        m_onfootTargetSpeed;
     CVector                        m_incarTargetPosition;
     CVector                        m_incarTargetSpeed;
-    int                            pad_150[64];
+    int                            pad_150[16];
     CVector                        m_positionDifference;
 
     struct SAMPAPI_EXPORT {
@@ -129,7 +129,7 @@ public:
     BOOL     Spawn(/* unused */ int a2, int nModel, /* unused */ int a4, CVector* pPosition, float fRotation, D3DCOLOR color, char nFightingStyle);
     void     Update(Synchronization::OnfootData* pData, TICK timestamp);
     void     Update(Synchronization::IncarData* pData, TICK timestamp);
-    void     Update(Synchronization::PassengerData* pData, TICK timestamp = SAMPAPI_UNUSED);
+    void     Update(Synchronization::PassengerData* pData);
     void     Remove();
     void     Kill();
     void     Chat(const char* szText);

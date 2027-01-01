@@ -37,7 +37,7 @@ void Commands::SetChatFontSize(const char* params) {
 }
 
 void Commands::DrawNameTagStatus(const char* params) {
-    CMDPROC(GetAddress(0x65B50))
+    CMDPROC(GetAddress(0x64B50))
     (params);
 }
 

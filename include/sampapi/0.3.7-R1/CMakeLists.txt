@@ -12,6 +12,7 @@ target_sources(sampapi
     CDeathWindow.h
     CDialog.h
     CEntity.h
+    CFont.h
     CFonts.h
     CGame.h
     CGangZonePool.h

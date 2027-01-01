@@ -16,7 +16,7 @@ CObjectEdit*& RefObjectEdit() {
 }
 
 CObjectEdit::CObjectEdit(IDirect3DDevice9* RefDevice) {
-  ((CObjectEdit*(__thiscall*)(CObjectEdit*, IDirect3DDevice9*))GetAddress(0x71600))(this, RefDevice);
+    ((void(__thiscall*)(CObjectEdit*, IDirect3DDevice9*))GetAddress(0x71600))(this, RefDevice);
 }
 
 float CObjectEdit::WorldToScreen(CVector* in, float* out) {

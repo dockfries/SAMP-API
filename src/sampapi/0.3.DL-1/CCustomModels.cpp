@@ -15,8 +15,8 @@ SAMPAPI_VAR CCustomModels*& RefCustomModels() {
     return *(CCustomModels**)GetAddress(0x2ACA28);
 }
 
-CCustomModels::CCustomModels(IDirect3DDevice9* pDevice) {
-    ((void(__thiscall*)(CCustomModels*, IDirect3DDevice9*))GetAddress(0xD890))(this, pDevice);
+CCustomModels::CCustomModels() {
+    ((void(__thiscall*)(CCustomModels*))GetAddress(0xD890))(this);
 }
 
 CCustomModels::~CCustomModels() {}

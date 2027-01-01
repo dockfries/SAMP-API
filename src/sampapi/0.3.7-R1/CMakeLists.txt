@@ -11,6 +11,7 @@ target_sources(sampapi
     CDeathWindow.cpp
     CDialog.cpp
     CEntity.cpp
+    CFont.cpp
     CFonts.cpp
     CGame.cpp
     CGangZonePool.cpp

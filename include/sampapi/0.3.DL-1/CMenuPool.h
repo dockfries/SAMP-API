@@ -26,7 +26,7 @@ public:
     CMenuPool();
     ~CMenuPool();
 
-    CMenu* Create(NUMBER nId, float fX, float fY, char nColumns, float fFirstColumnWidth, float fSecondColumnWidth, const CMenu::Interaction* pInteraction);
+    CMenu* Create(NUMBER nId, const char* szTitle, float fX, float fY, char nColumns, float fFirstColumnWidth, float fSecondColumnWidth, const CMenu::Interaction* pInteraction);
     BOOL   Delete(NUMBER nId);
     void   Show(NUMBER nId);
     void   Hide(NUMBER nId);

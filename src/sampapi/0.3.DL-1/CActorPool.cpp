@@ -20,7 +20,7 @@ CActorPool::~CActorPool() {
 }
 
 CActor* CActorPool::Get(ID nId) {
-    return ((CActor * (__thiscall*)(CActorPool*, ID)) GetAddress(0x1615))(this, nId);
+    return ((CActor * (__thiscall*)(CActorPool*, ID)) GetAddress(0x1610))(this, nId);
 }
 
 BOOL CActorPool::DoesExist(ID nId) {

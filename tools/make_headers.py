@@ -5,8 +5,8 @@ include_root = Path('include')
 sampapi_includes = include_root / 'sampapi'
 
 includes = defaultdict(lambda: [])
-for dir in sampapi_includes.iterdir():
-    for path in dir.glob('**/*.h'):
+for dir in sorted(p for p in sampapi_includes.iterdir() if p.is_dir()):
+    for path in sorted(dir.glob('**/*.h')):
         header_path = sampapi_includes / path.name
         include_str = str(PurePosixPath(path.relative_to(include_root)))
         includes[header_path].append(f'#include "{include_str}"\n')

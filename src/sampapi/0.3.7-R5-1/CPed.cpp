@@ -31,7 +31,7 @@ void CPed::SetInitialState() {
 }
 
 AimStuff::Aim* CPed::GetAim() {
-    return ((AimStuff::Aim * (__thiscall*)(CPed*)) GetAddress(0xABBF0))(this);
+    return ((AimStuff::Aim * (__thiscall*)(CPed*)) GetAddress(0xABC20))(this);
 }
 
 void CPed::SetAim(const AimStuff::Aim* pAim) {
@@ -123,7 +123,7 @@ void CPed::SetArmedWeapon(int nWeapon, bool bGameFunc) {
 }
 
 void CPed::RemoveWeaponWhenEnteringVehicle() {
-    ((void(__thiscall*)(CPed*))GetAddress(0xAC140))(this);
+    ((void(__thiscall*)(CPed*))GetAddress(0xAC110))(this);
 }
 
 ::CWeapon* CPed::GetCurrentWeaponSlot() {

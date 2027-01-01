@@ -24,7 +24,7 @@ CFonts::~CFonts() {
 }
 
 void CFonts::OnLostDevice() {
-    ((void(__thiscall*)(CFonts*))GetAddress(0x70EA0))(this);
+    ((void(__thiscall*)(CFonts*))GetAddress(0x6B180))(this);
 }
 
 void CFonts::OnResetDevice() {

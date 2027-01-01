@@ -95,11 +95,11 @@ void CPed::SetState(char nValue) {
 }
 
 void CPed::SetRotation(float fValue) {
-    ((void(__thiscall*)(CPed*, float))GetAddress(0xA67D0))(this, fValue);
+    ((void(__thiscall*)(CPed*, float))GetAddress(0xA6820))(this, fValue);
 }
 
 void CPed::ForceRotation(float fValue) {
-    ((void(__thiscall*)(CPed*, float))GetAddress(0xA6820))(this, fValue);
+    ((void(__thiscall*)(CPed*, float))GetAddress(0xA67D0))(this, fValue);
 }
 
 BOOL CPed::IsPassenger() {
@@ -211,7 +211,7 @@ void CPed::ResetDamageEntity() {
 }
 
 void CPed::RemoveWeaponModel(int nModel) {
-    ((void(__thiscall*)(CPed*, int))GetAddress(0xA817C))(this, nModel);
+    ((void(__thiscall*)(CPed*, int))GetAddress(0xA8170))(this, nModel);
 }
 
 float CPed::GetAimZ() {
@@ -294,8 +294,8 @@ BOOL CPed::DoesUrinating() {
     return ((BOOL(__thiscall*)(CPed*))GetAddress(0xA8B00))(this);
 }
 
-void CPed::GetBonePosition(int nBone, CVector* pPosition) {
-    ((void(__thiscall*)(CPed*, int, CVector*))GetAddress(0xA8D70))(this, nBone, pPosition);
+void CPed::GetBonePosition(unsigned int boneId, CVector* position) {
+    ((void(__thiscall*)(CPed*, unsigned int, CVector*))GetAddress(0xA8D20))(this, boneId, position);
 }
 
 void CPed::SetKeys(short controllerState, short sLeftStickX, short sLeftStickY) {

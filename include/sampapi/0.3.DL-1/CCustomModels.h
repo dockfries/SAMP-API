@@ -24,7 +24,7 @@ public:
     char* m_szLocalPath;
     char field_112[8027];
 
-    CCustomModels(IDirect3DDevice9* pDevice);
+    CCustomModels();
     ~CCustomModels();
 
     bool InitDirectory();

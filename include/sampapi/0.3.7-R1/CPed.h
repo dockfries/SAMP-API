@@ -181,7 +181,7 @@ public:
     void           DeleteAllAccessories();
     void           AddAccessory(int nSlot, const Accessory* pInfo);
     CObject*       GetAccessory(int nSlot);
-    void           GetBonePosition(int nBone, CVector* pPosition);
+    void           GetBonePosition(unsigned int boneId, CVector* position);
     void           GiveWeapon(int nWeapon, int nAmmo);
     BOOL           IsInVehicle();
 };

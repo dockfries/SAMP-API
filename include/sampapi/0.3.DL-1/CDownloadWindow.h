@@ -49,11 +49,9 @@ public:
 
     void GetScreenRect(CRect* pRect);
     void DoesExist(int nFileId);
-    void Show();
-    void AddEntry(char nFileType, int nFileId, char nFileState, int nFileDownloaded, int nFileRemainDownload, int a7);
+    void Show(int nCount);
+    void AddEntry(char nFileType, int nFileId, char nFileState, int nFileDownloaded, int nFileRemainDownload, int nError, const char* szDetail);
     void Draw();
-    void ResetDialogControl(CDXUTDialog* pDialog);
-    void FreePool();
     void PushBack(DownloadedFileInfo* pInfo);
     void DeleteFile(unsigned int nId);
     void ResizePool(unsigned int nId);

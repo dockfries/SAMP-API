@@ -300,7 +300,7 @@ void RPCHandlers::ScrHideTextDrawForPlayer(RPCParameters* pParams) {
 }
 
 void RPCHandlers::ScrTextDrawSetString(RPCParameters* pParams) {
-    ((void(*)(RPCParameters*))GetAddress(0x1CF70))(pParams);
+    ((void(*)(RPCParameters*))GetAddress(0x1CA30))(pParams);
 }
 
 void RPCHandlers::ScrGangZoneCreate(RPCParameters* pParams) {

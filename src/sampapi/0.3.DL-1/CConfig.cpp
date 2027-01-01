@@ -32,11 +32,11 @@ int CConfig::GetIndex(const char* szEntry) {
 }
 
 bool CConfig::DoesExist(const char* szEntry) {
-    return ((bool(__thiscall*)(CConfig*, const char*))GetAddress(0x65D30))(this, szEntry);
+    return ((bool(__thiscall*)(CConfig*, const char*))GetAddress(0x657B0))(this, szEntry);
 }
 
 int CConfig::CreateEntry(const char* szName) {
-    return ((int(__thiscall*)(CConfig*, const char*))GetAddress(0x657B0))(this, szName);
+    return ((int(__thiscall*)(CConfig*, const char*))GetAddress(0x657D0))(this, szName);
 }
 
 int CConfig::GetIntValue(const char* szEntry) {

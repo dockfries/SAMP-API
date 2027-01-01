@@ -95,13 +95,14 @@ public:
         ID m_nActor;
     } m_cameraTarget;
 
+    TICK m_lastCameraTargetUpdate;
+
     struct SAMPAPI_EXPORT {
         CVector m_direction;
         TICK    m_lastUpdate;
         TICK    m_lastLook;
     } m_head;
 
-    TICK m_lastHeadUpdate;
     TICK m_lastAnyUpdate;
     char m_szName[256];
 

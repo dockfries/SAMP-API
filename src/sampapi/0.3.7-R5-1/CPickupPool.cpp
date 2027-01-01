@@ -20,7 +20,7 @@ CPickupPool::~CPickupPool() {
 }
 
 void CPickupPool::Create(Pickup* pData, int nId) {
-    ((void(__thiscall*)(CPickupPool*, Pickup*, int))GetAddress(0x12F20))(this, pData, nId);
+    ((void(__thiscall*)(CPickupPool*, Pickup*, int))GetAddress(0x13270))(this, pData, nId);
 }
 
 void CPickupPool::CreateWeapon(int nModel, CVector position, int nAmmo, ID nExOwner) {

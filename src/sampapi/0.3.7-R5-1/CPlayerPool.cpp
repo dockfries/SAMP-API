@@ -59,8 +59,14 @@ const char* CPlayerPool::GetLocalPlayerName() {
     return ((const char*(__thiscall*)(CPlayerPool*))GetAddress(0xA4E0))(this);
 }
 
+CPlayerInfo* CPlayerPool::GetAt(ID nId) {
+    return ((CPlayerInfo * (__thiscall*)(CPlayerPool*, ID)) GetAddress(0x10D0))(this, nId);
+}
+
 BOOL CPlayerPool::IsDisconnected(ID nId) {
-    return ((BOOL(__thiscall*)(CPlayerPool*, ID))GetAddress(0x10D0))(this, nId);
+    if (nId < 0 || nId >= MAX_PLAYERS)
+        return 0;
+    return m_pObject[nId] == nullptr;
 }
 
 BOOL CPlayerPool::IsConnected(ID nId) {
@@ -68,7 +74,7 @@ BOOL CPlayerPool::IsConnected(ID nId) {
 }
 
 void CPlayerPool::SetLocalPlayerName(const char* szName) {
-    ((void(__thiscall*)(CPlayerPool*, const char*))GetAddress(0xB8A0))(this, szName);
+    ((void(__thiscall*)(CPlayerPool*, const char*))GetAddress(0xB900))(this, szName);
 }
 
 void CPlayerPool::SetAt(ID nId, CPlayerInfo* pObject) {

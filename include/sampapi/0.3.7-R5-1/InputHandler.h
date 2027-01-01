@@ -21,7 +21,7 @@ namespace InputHandler {
     SAMPAPI_EXPORT SAMPAPI_VAR void*& RefPrevWindowProc();
     SAMPAPI_EXPORT SAMPAPI_VAR unsigned int& RefAntiCheatDetectCount();
 
-    SAMPAPI_EXPORT int  WindowProc(unsigned int uMsg, unsigned int wParam, long lParam);
+    SAMPAPI_EXPORT int  WindowProc(void* hWnd, unsigned int uMsg, unsigned int wParam, long lParam);
     SAMPAPI_EXPORT BOOL KeyPressHandler(unsigned int nKey);
     SAMPAPI_EXPORT BOOL CharInputHandler(unsigned int nChar);
     SAMPAPI_EXPORT BOOL Initialize();

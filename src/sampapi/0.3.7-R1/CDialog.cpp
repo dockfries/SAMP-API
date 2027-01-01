@@ -44,7 +44,7 @@ void CDialog::UpdateRects() {
 }
 
 int CDialog::GetTextScreenLength(const char* pText) {
-    return ((int(__thiscall*)(CDialog*, const char*))GetAddress(0x6B0D0))(this, pText);
+    return ((int(__thiscall*)(CDialog*, const char*))GetAddress(0x6B090))(this, pText);
 }
 
 void CDialog::ResetDialogControls(CDXUTDialog* pDialog) {

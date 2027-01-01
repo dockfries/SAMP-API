@@ -16,7 +16,7 @@ CCamera::CCamera() {
 }
 
 void CCamera::Detach() {
-    ((void(__thiscall*)(CCamera*))GetAddress(0x990E0))(this);
+    ((void(__thiscall*)(CCamera*))GetAddress(0x991D0))(this);
 }
 
 void CCamera::Set(CVector position, CVector rotation) {
@@ -28,7 +28,7 @@ void CCamera::PointAt(CVector position, int nSwitchStyle) {
 }
 
 void CCamera::Restore() {
-    ((void(__thiscall*)(CCamera*))GetAddress(0x991D0))(this);
+    ((void(__thiscall*)(CCamera*))GetAddress(0x990E0))(this);
 }
 
 void CCamera::SetTrackVector(CVector* pPointAt, CVector* pTransverseTo, int nTime, bool bSmooth) {

@@ -1,5 +1,8 @@
 #pragma once
 #include "sampapi/0.3.7-R1/CMenu.h"
+#include "sampapi/0.3.7-R2/CMenu.h"
+#include "sampapi/0.3.7-R3/CMenu.h"
 #include "sampapi/0.3.7-R3-1/CMenu.h"
+#include "sampapi/0.3.7-R4/CMenu.h"
 #include "sampapi/0.3.7-R5-1/CMenu.h"
 #include "sampapi/0.3.DL-1/CMenu.h"

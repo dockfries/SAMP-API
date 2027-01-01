@@ -44,11 +44,11 @@ void KeyStuff::Initialize() {
 }
 
 void KeyStuff::ApplyKeys() {
-    ((void(__cdecl*)())GetAddress(0xA2260))();
+    ((void(__cdecl*)())GetAddress(0xA22A0))();
 }
 
 void KeyStuff::UpdateKeys() {
-    ((void(__cdecl*)())GetAddress(0xA22A0))();
+    ((void(__cdecl*)())GetAddress(0xA2260))();
 }
 
 void KeyStuff::SetKeys(int nPlayerNumber, const CPad* pPad) {

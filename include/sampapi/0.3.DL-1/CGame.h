@@ -34,13 +34,6 @@ public:
     CPed*    m_pPlayerPed;
 
     struct SAMPAPI_EXPORT {
-        CVector m_position;
-        CVector m_size;
-        BOOL    m_bEnabled;
-        GTAREF  m_handle;
-    } m_checkpoint;
-
-    struct SAMPAPI_EXPORT {
         CVector m_currentPosition;
         CVector m_nextPosition;
         float   m_fSize;
@@ -50,12 +43,19 @@ public:
         GTAREF  m_handle;
     } m_racingCheckpoint;
 
-    int          m_nCursorMode;
-    unsigned int m_nInputEnableWaitFrames;
-    BOOL         m_bClockEnabled;
+    struct SAMPAPI_EXPORT {
+        CVector m_position;
+        CVector m_size;
+        BOOL    m_bEnabled;
+        GTAREF  m_handle;
+    } m_checkpoint;
+
     int          field_61;
     BOOL         m_bHeadMove;
     int          m_nFrameLimiter;
+    int          m_nCursorMode;
+    unsigned int m_nInputEnableWaitFrames;
+    BOOL         m_bClockEnabled;
     char         field_6d;
     bool         m_aKeepLoadedVehicleModels[212];
 

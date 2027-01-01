@@ -11,8 +11,8 @@
 
 SAMPAPI_BEGIN_V03DL_1
 
-CMenu::CMenu(float fX, float fY, char nColumns, float fFirstColumnWidth, float fSecondColumnWidth, const Interaction* pInteraction) {
-    ((void(__thiscall*)(CMenu*, float, float, char, float, float, const Interaction*))GetAddress(0xA7160))(this, fX, fY, nColumns, fFirstColumnWidth, fSecondColumnWidth, pInteraction);
+CMenu::CMenu(const char* szTitle, float fX, float fY, char nColumns, float fFirstColumnWidth, float fSecondColumnWidth, const Interaction* pInteraction) {
+    ((void(__thiscall*)(CMenu*, const char*, float, float, char, float, float, const Interaction*))GetAddress(0xA7160))(this, szTitle, fX, fY, nColumns, fFirstColumnWidth, fSecondColumnWidth, pInteraction);
 }
 
 void CMenu::AddItem(NUMBER nColumn, NUMBER nRow, const char* szText) {

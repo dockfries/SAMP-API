@@ -28,6 +28,8 @@ public:
     ID3DXSprite*      m_pDefaultSprite;
     IDirect3DDevice9* m_pDevice;
     char*             m_szTempBuffer;
+    int               m_nCharHeight;
+    int               m_nLittleCharHeight;
 
     CFonts(IDirect3DDevice9* pDevice);
     ~CFonts();

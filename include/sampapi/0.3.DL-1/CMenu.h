@@ -40,7 +40,7 @@ public:
     unsigned char m_nColumnCount[MAX_COLUMNS];
     GTAREF        m_panel;
 
-    CMenu(float fX, float fY, char nColumns, float fFirstColumnWidth, float fSecondColumnWidth, const Interaction* pInteraction);
+    CMenu(const char* szTitle, float fX, float fY, char nColumns, float fFirstColumnWidth, float fSecondColumnWidth, const Interaction* pInteraction);
     CMenu() {
         Hide();
     }
